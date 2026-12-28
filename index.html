@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXORA FASHION — Define Your Style. Wear Your Confidence.</title>
+  <meta
+    name="description"
+    content="LUXORA FASHION is a modern luxury clothing e-commerce storefront template featuring minimalist fashion, cart persistence, wishlist, and WhatsApp order preparation. Built by Prashant Web Studio."
+  />
+  <meta name="theme-color" content="#0e0e0e" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LOADING OVERLAY -->
+  <div class="loader" id="pageLoader" aria-hidden="true">
+    <span class="loader-brand">LUXORA</span>
+  </div>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar" id="announcementBar">
+    DEMO STORE • Free delivery inside Kathmandu Valley on orders above NPR 3,500 (Placeholder)
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#collections">Collections</a>
+          <a href="#shop">Shop</a>
+          <a href="#new-arrivals">New Arrivals</a>
+          <a href="#best-sellers">Best Sellers</a>
+        </nav>
+      </div>
+
+      <a href="#home" class="brand-logo" id="brandLogoLink" aria-label="LUXORA FASHION Home">
+        <span id="brandLogoText">LUXORA</span>
+      </a>
+
+      <div class="header-right">
+        <button class="icon-btn" id="openSearchBtn" type="button" aria-label="Search products">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn badge-btn" id="openWishlistBtn" type="button" aria-label="Open wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn badge-btn" id="openCartBtn" type="button" aria-label="Open shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- EXPANDABLE SEARCH BAR -->
+    <div class="header-search" id="headerSearchBar" aria-hidden="true">
+      <div class="container header-search-inner">
+        <input type="search" id="globalSearchInput" placeholder="Search shirts, hoodies, jeans, shoes..." aria-label="Search store products" />
+        <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER MENU -->
+  <div class="overlay-backdrop" id="navBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="drawer-brand">LUXORA</span>
+      <button type="button" class="icon-btn" id="closeMobileMenuBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#trending">Trending Now</a>
+      <a href="#new-arrivals">New Arrivals</a>
+      <a href="#best-sellers">Best Sellers</a>
+      <a href="#shop">Full Catalog (20 Items)</a>
+      <a href="#reviews">Customer Reviews</a>
+    </nav>
+    <p class="mobile-drawer-tagline" id="mobileTagline">Define Your Style. Wear Your Confidence.</p>
+  </aside>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-media" id="heroMedia"></div>
+      <div class="hero-scrim"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Autumn / Winter Collection &bull; Demo Store</p>
+        <h1 class="hero-title" id="heroHeadline">NEW SEASON. NEW STYLE.</h1>
+        <p class="hero-subtext" id="heroSubtext">
+          Minimalist silhouettes, elevated essentials, and curated contemporary fashion designed for everyday confidence.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-light">Shop Now</a>
+          <a href="#collections" class="btn btn-outline-light">Explore Collections</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COLLECTIONS -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Curated Edits</p>
+          <h2 class="section-title">Featured Collections</h2>
+        </div>
+        <div class="collections-grid" id="collectionsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TRENDING PRODUCTS -->
+    <section class="section section-beige" id="trending">
+      <div class="container">
+        <div class="section-header split-head">
+          <div>
+            <p class="section-eyebrow">In Demand</p>
+            <h2 class="section-title">Trending Products</h2>
+          </div>
+          <a href="#shop" class="text-link">View All &rarr;</a>
+        </div>
+        <div class="product-grid" id="trendingGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROMOTIONAL BANNER -->
+    <section class="promo-banner" id="promoBanner">
+      <div class="promo-media" id="promoMedia"></div>
+      <div class="promo-scrim"></div>
+      <div class="container promo-content">
+        <p class="eyebrow" id="promoEyebrow">Seasonal Archive (Demo Offer)</p>
+        <h2 class="promo-title" id="promoTitle">Up to 30% Off Outerwear &amp; Essentials</h2>
+        <p class="promo-text" id="promoText">Limited-time sample promotion. Update copy and link inside config.js for your client.</p>
+        <a href="#shop" class="btn btn-light">Shop the Edit</a>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section" id="new-arrivals">
+      <div class="container">
+        <div class="section-header split-head">
+          <div>
+            <p class="section-eyebrow">Just Landed</p>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <a href="#shop" class="text-link">Browse Catalog &rarr;</a>
+        </div>
+        <div class="product-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- FULL PRODUCT CATALOG -->
+    <section class="section section-grey" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">20 Demo Products &bull; Prices in NPR</p>
+          <h2 class="section-title">Shop the Collection</h2>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-bar" id="categoryBar" role="tablist" aria-label="Product categories"></div>
+          <div class="catalog-tools">
+            <input type="search" id="catalogSearch" placeholder="Filter by name or category..." aria-label="Filter
